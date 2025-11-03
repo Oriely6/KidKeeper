@@ -1,0 +1,21 @@
+[V] login 
+[V] register
+[V] auto login on entry
+
+[V] homepage
+[V] select babysitter
+[V] order
+[V] My orders
+[V] 
+
+[V] baby sitter search page
+
+[v] delete user
+[v] overlapping scheduling
+[V] delete event
+[V] upload image
+
+[ ] homepage design
+
+backend -npm start
+frontend -npm run dev
